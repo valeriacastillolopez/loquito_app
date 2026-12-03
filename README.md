@@ -1,3 +1,4 @@
+# EN ESTE REPO ESTAN EL README, CHANGELOG DE BITACORA DE VERSIONES Y EL REPORTE DE PRUEBAS
 # loquito
 app para integradora, celular del loquito.
 
